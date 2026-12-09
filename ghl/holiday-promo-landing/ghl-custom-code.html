@@ -1,0 +1,571 @@
+<!-- ===== Tubs of Fun | Ultimate Gift Event landing page + Perfect Hot Tub Quiz ===== -->
+<!-- Paste the whole file into ONE GHL Custom Code element, inside a full-width section with no padding. -->
+<!-- Site header and footer stay as the GHL global sections. The quiz script below is the live quiz, unchanged. -->
+<div id="tofp">
+<style>
+#tofp{--navy:#0b2c63;--navy-d:#071d42;--ink:#1c2940;--muted:#56627a;--bg:#f4f7fb;--sky:#e9f1fb;--line:#dfe6f0;
+  --orange:#f25c00;--orange-d:#d94f00;--red:#b5263a;--gold:#f4d8ae;--cream:#fff5e7;
+  width:100%;color:var(--ink);font:17px/1.65 Arial,Helvetica,sans-serif;background:#fff}
+#tofp *,#tofp *::before,#tofp *::after{box-sizing:border-box}
+#tofp h1,#tofp h2,#tofp h3,#tofp p,#tofp ul,#tofp ol{margin:0}
+#tofp a{color:inherit}
+#tofp img{max-width:100%;height:auto;display:block}
+#tofp .in{max-width:1180px;margin:0 auto;padding:0 22px}
+#tofp .sec{padding:84px 0}
+#tofp .kick{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-d)}
+#tofp .kick::before{content:"";width:28px;height:3px;border-radius:3px;background:currentColor}
+#tofp h2.t{font-weight:900;color:var(--navy);font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.02em;margin:14px 0 16px}
+#tofp .sub{color:var(--muted);font-size:18px;max-width:680px}
+#tofp .center{text-align:center}
+#tofp .center .sub{margin:0 auto}
+#tofp .pbtn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:10px;padding:17px 28px;font:800 19px/1.1 Arial,Helvetica,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--orange);background:var(--orange);color:#fff;box-shadow:0 10px 24px rgba(242,92,0,.28);transition:background .15s,transform .15s,box-shadow .15s}
+#tofp .pbtn:hover{background:var(--orange-d);border-color:var(--orange-d);transform:translateY(-2px);box-shadow:0 14px 28px rgba(242,92,0,.34)}
+#tofp .pbtn .ar{transition:transform .15s}
+#tofp .pbtn:hover .ar{transform:translateX(4px)}
+#tofp .pbtn.ghost{background:transparent;box-shadow:none;border-color:rgba(255,255,255,.55);color:#fff;font-size:17px}
+#tofp .pbtn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+#tofp .pbtn.navy{background:transparent;box-shadow:none;border-color:var(--navy);color:var(--navy);font-size:17px}
+#tofp .pbtn.navy:hover{background:var(--navy);color:#fff}
+#tofp .note{font-size:13px;color:var(--muted)}
+
+/* HERO */
+#tofp .hero{position:relative;isolation:isolate;color:#fff;background:#071d42 url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_2200/u_https://assets.cdn.filesafe.space/Q8i1yKqsccON1uqGARTN/media/6acfae84ebf7eb1c9ed0ef08.png") center right/cover no-repeat}
+#tofp .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(7,22,52,.97) 0%,rgba(7,22,52,.9) 42%,rgba(7,22,52,.55) 72%,rgba(7,22,52,.35) 100%)}
+#tofp .hero .in{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:80px}
+#tofp .badge{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;border-radius:99px;padding:7px 16px;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+#tofp .hero h1{font-weight:900;font-size:clamp(38px,5.2vw,66px);line-height:1.02;letter-spacing:-.025em;margin:20px 0 18px}
+#tofp .hero h1 span{color:var(--gold)}
+#tofp .hero .lead{font-size:19px;color:#dbe4f2;max-width:560px}
+#tofp .offer{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 6px}
+#tofp .offer div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 18px;min-width:150px}
+#tofp .offer b{display:block;font-size:34px;font-weight:900;line-height:1.05;color:#fff}
+#tofp .offer span{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+#tofp .hero .fine{font-size:12.5px;color:#b9c5d8;margin-top:8px}
+#tofp .ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+#tofp .time{display:flex;align-items:center;gap:8px;font-size:14px;color:#dbe4f2;margin-top:14px}
+#tofp .time::before{content:"";width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2)}
+#tofp .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);font-size:14px;font-weight:700;color:#fff}
+#tofp .trust span::before{content:"✓";color:var(--gold);margin-right:7px}
+#tofp .gift{position:relative}
+#tofp .gift img{border-radius:20px;box-shadow:0 34px 80px rgba(0,0,0,.55);border:6px solid rgba(255,255,255,.95);transform:rotate(1.5deg)}
+#tofp .gift .tag{position:relative;z-index:1;margin:22px auto 0;max-width:340px;text-align:center;background:#fff;color:var(--navy);border-radius:14px;padding:12px 16px;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:14px;font-weight:800;line-height:1.3}
+#tofp .gift .tag b{display:block;color:var(--red);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+
+/* STRIP */
+#tofp .strip{background:var(--navy);color:#fff}
+#tofp .strip .in{display:grid;grid-template-columns:repeat(4,1fr)}
+#tofp .strip div div{padding:22px 16px;text-align:center;border-left:1px solid rgba(255,255,255,.14)}
+#tofp .strip div div:first-child{border-left:0}
+#tofp .strip b{display:block;font-size:19px;font-weight:900}
+#tofp .strip span{font-size:13.5px;color:#c3d0e6}
+
+/* HOW */
+#tofp .how{background:var(--bg)}
+#tofp .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:44px 0 40px;counter-reset:s}
+#tofp .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 26px 28px;box-shadow:0 10px 30px rgba(11,44,99,.06)}
+#tofp .step::before{counter-increment:s;content:"0" counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--sky);color:var(--navy);font-weight:900;font-size:17px;margin-bottom:16px}
+#tofp .step h3{font-size:20px;font-weight:900;color:var(--navy);margin-bottom:8px}
+#tofp .step p{color:var(--muted);font-size:16px}
+
+/* QUIZ: only the heading level changes, so the page keeps one H1 */
+#tofq2{scroll-margin-top:12px}
+#tofq2 h2.qh{font-size:clamp(36px,4.6vw,60px);margin:16px 0 18px}
+@media(max-width:900px){#tofq2 h2.qh{margin:12px 0 4px}}
+
+/* WHY */
+#tofp .why .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+#tofp .wcard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(11,44,99,.07);display:flex;flex-direction:column}
+#tofp .wcard .ph{aspect-ratio:4/3;background:#dfe6f0 center/cover no-repeat}
+#tofp .wcard .bd{padding:24px 24px 28px}
+#tofp .wcard h3{font-size:21px;font-weight:900;color:var(--navy);margin-bottom:8px}
+#tofp .wcard p{color:var(--muted);font-size:16px}
+
+/* TRADE */
+#tofp .trade{background:var(--sky)}
+#tofp .trade .in{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+#tofp .trade img{border-radius:20px;box-shadow:0 26px 60px rgba(11,44,99,.22)}
+#tofp .list{list-style:none;padding:0;margin:22px 0 28px;display:grid;gap:10px}
+#tofp .list li{position:relative;padding-left:34px;font-size:16.5px}
+#tofp .list li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:900;display:grid;place-items:center}
+
+/* LOCAL */
+#tofp .local{background:linear-gradient(120deg,#0b2c63,#123f86);color:#fff;position:relative;overflow:hidden}
+#tofp .local .in{display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:center}
+#tofp .local h2.t{color:#fff}
+#tofp .local .sub{color:#cfdbef}
+#tofp .facts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+#tofp .fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:20px 22px}
+#tofp .fact b{display:block;font-size:18px;font-weight:900;margin-bottom:4px}
+#tofp .fact span{font-size:15px;color:#cfdbef}
+#tofp .bear{justify-self:center;max-width:280px;filter:drop-shadow(0 26px 40px rgba(0,0,0,.35))}
+
+/* FAQ */
+#tofp .faq .in{max-width:860px}
+#tofp details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-top:12px;transition:box-shadow .15s}
+#tofp details[open]{box-shadow:0 12px 30px rgba(11,44,99,.08)}
+#tofp summary{list-style:none;cursor:pointer;padding:20px 56px 20px 22px;font-weight:800;font-size:17.5px;color:var(--navy);position:relative}
+#tofp summary::-webkit-details-marker{display:none}
+#tofp summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--sky);color:var(--navy);display:grid;place-items:center;font-size:20px;font-weight:700;line-height:1}
+#tofp details[open] summary::after{content:"\2212"}
+#tofp details p{padding:0 22px 22px;color:var(--muted);font-size:16px}
+
+/* FINAL */
+#tofp .final{position:relative;isolation:isolate;color:#fff;text-align:center;background:#071d42 url("https://images.leadconnectorhq.com/image/f_webp/q_80/r_1600/u_https://assets.cdn.filesafe.space/Q8i1yKqsccON1uqGARTN/media/67b3852d551acb27b820f9b6.jpeg") center/cover no-repeat}
+#tofp .final::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(7,22,52,.84)}
+#tofp .final h2.t{color:#fff;max-width:760px;margin-left:auto;margin-right:auto}
+#tofp .final .sub{color:#d5dfee}
+#tofp .final .ctas{justify-content:center}
+#tofp .final .fine{font-size:12.5px;color:#aebbd0;margin-top:22px}
+
+/* STICKY MOBILE BAR */
+#tofp .stick{position:fixed;left:12px;right:84px;bottom:14px;z-index:9990;display:none;transform:translateY(140%);transition:transform .25s}
+#tofp .stick.on{transform:none}
+#tofp .stick a{width:100%;padding:15px 18px;font-size:17px;border-radius:12px}
+
+@media(max-width:980px){
+  #tofp .hero .in,#tofp .trade .in,#tofp .local .in{grid-template-columns:1fr;gap:36px}
+  #tofp .gift{max-width:460px}
+  #tofp .why .grid,#tofp .steps{grid-template-columns:1fr}
+  #tofp .bear{max-width:190px}
+}
+@media(max-width:760px){
+  #tofp{font-size:16px}
+  #tofp .sec{padding:60px 0}
+  #tofp .in{padding:0 18px}
+  #tofp .hero .in{padding-top:40px;padding-bottom:48px}
+  #tofp .hero::before{background:linear-gradient(180deg,rgba(7,22,52,.93),rgba(7,22,52,.86))}
+  #tofp .hero .lead{font-size:17px}
+  #tofp .offer div{min-width:0;flex:1}
+  #tofp .offer b{font-size:28px}
+  #tofp .ctas .pbtn{width:100%}
+  #tofp .offer span{letter-spacing:.06em}
+  #tofp .strip .in{grid-template-columns:1fr 1fr;padding:0}
+  #tofp .strip div div{border-left:0;border-top:1px solid rgba(255,255,255,.12)}
+  #tofp .strip div div:nth-child(even){border-left:1px solid rgba(255,255,255,.12)}
+  #tofp .facts{grid-template-columns:1fr}
+  #tofp .stick{display:block}
+}
+@media(prefers-reduced-motion:reduce){#tofp *{transition:none!important}}
+</style>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="in">
+    <div>
+      <span class="badge">★ The Ultimate Gift Event</span>
+      <h1>The ultimate gift is <span>waiting outside.</span></h1>
+      <p class="lead">Bring home a Bullfrog hot tub this holiday season with 0% interest financing and $0 down on in-stock tubs. Our free 60-second quiz shows you which model fits your family, your backyard and your budget.</p>
+      <div class="offer">
+        <div><b>0%</b><span>Interest financing</span></div>
+        <div><b>$0</b><span>Down payment</span></div>
+      </div>
+      <p class="fine">On in-stock tubs with approved credit. See store for details. Promotion not offered with any other discount.</p>
+      <div class="ctas">
+        <a class="pbtn js-quiz" href="#tofq2" data-cta="hero">Find My Perfect Hot Tub <span class="ar">→</span></a>
+        <a class="pbtn ghost" href="tel:+17012340705" data-cta="hero_call">Call (701) 234-0705</a>
+      </div>
+      <p class="time">Free, about 60 seconds, and you see your match right away.</p>
+      <div class="trust"><span>Trusted since 1991</span><span>Licensed &amp; insured</span><span>West Fargo showroom</span></div>
+    </div>
+    <div class="gift">
+      <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1000/u_https://files.leadconnectorhq.com/file/6b104460862bba97e4c65025/ed40dbad-636f-4a45-9de4-88a30e4eb474.png" width="1000" height="1000" alt="A family soaking in a Tubs of Fun hot tub wrapped with a red holiday bow on a snowy evening" fetchpriority="high">
+      <div class="tag"><b>In-stock tubs only</b>When a model sells, its offer goes with it.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. OFFER STRIP -->
+<div class="strip"><div class="in">
+  <div><b>0% interest</b><span>Promotional financing</span></div>
+  <div><b>$0 down</b><span>On in-stock hot tubs</span></div>
+  <div><b>From $99/month</b><span>With approved credit</span></div>
+  <div><b>Since 1991</b><span>Local to West Fargo</span></div>
+</div></div>
+
+<!-- 3. HOW IT WORKS -->
+<section class="sec how">
+  <div class="in center">
+    <span class="kick">How it works</span>
+    <h2 class="t">The right hot tub in three easy steps</h2>
+    <p class="sub">Choosing a hot tub is easier when someone narrows the field for you. Answer a few questions and we will point you to the Bullfrog model that suits the way you plan to use it.</p>
+    <div class="steps">
+      <div class="step"><h3>Take the 60-second quiz</h3><p>Tell us who will soak, why you want a hot tub and how much room you have. Every answer is a single tap.</p></div>
+      <div class="step"><h3>See your match on screen</h3><p>The quiz shows the Bullfrog model and series that fit your answers the moment you finish.</p></div>
+      <div class="step"><h3>Get your holiday price</h3><p>A Tubs of Fun specialist calls with that model's monthly payment, what is in stock and delivery timing.</p></div>
+    </div>
+    <a class="pbtn js-quiz" href="#tofq2" data-cta="how">Start the Quiz <span class="ar">→</span></a>
+  </div>
+</section>
+
+<!-- 4. THE QUIZ (live code, unchanged script) -->
+<!-- ===== Tubs of Fun | Perfect Hot Tub Quiz v2 | PROGRAMMATIC (GEO) ===== -->
+<!-- Paste into a GHL Custom Code element. Site header/footer stay as GHL global sections. -->
+<div id="tofq2">
+<style>
+#tofq2{--navy:#08182c;--panel:#10263d;--gold:#f4d8ae;--cream:#fff5e7;--muted:#c2cddd;--red:#b5263a;--red2:#9a1f31;--line:#ffffff24;
+  --hero:url("https://assets.cdn.filesafe.space/Q8i1yKqsccON1uqGARTN/media/67b3852d551acb27b820f9b6.jpeg");
+  position:relative;isolation:isolate;width:100%;overflow:hidden;color:var(--cream);font:16px/1.6 Arial,Helvetica,sans-serif;
+  background:var(--navy) var(--hero) center/cover no-repeat}
+#tofq2::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,rgba(8,24,44,.96) 0%,rgba(8,24,44,.88) 48%,rgba(8,24,44,.66) 100%)}
+#tofq2 *,#tofq2 *::before,#tofq2 *::after{box-sizing:border-box}
+#tofq2 [hidden]{display:none!important}
+#tofq2 h1,#tofq2 h2,#tofq2 h3,#tofq2 p{margin:0}
+#tofq2 h1,#tofq2 h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.08;letter-spacing:-.035em;color:var(--cream)}
+#tofq2 h1 em,#tofq2 h2 em{color:var(--gold)}
+#tofq2 a{color:inherit;text-decoration:none}
+#tofq2 .wrap{max-width:1180px;margin:0 auto;padding:64px 22px;display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+#tofq2 .eyebrow{display:inline-flex;gap:10px;align-items:center;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+#tofq2 .eyebrow::before{content:"";width:28px;height:2px;background:var(--gold)}
+#tofq2 h1{font-size:clamp(38px,5vw,66px);margin:16px 0 18px}
+#tofq2 .lead{color:var(--muted);font-size:17px;max-width:520px}
+#tofq2 .stats{display:flex;gap:14px;margin:26px 0 8px;flex-wrap:wrap}
+#tofq2 .stat{border:1px solid var(--line);border-radius:12px;padding:12px 18px;background:#ffffff0d}
+#tofq2 .stat b{display:block;font:400 32px/1 Georgia,serif;color:var(--gold)}
+#tofq2 .stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+#tofq2 .fine{font-size:12px;color:#c2cddd99;margin-top:6px}
+#tofq2 .ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:8px;color:var(--cream);font-size:15px}
+#tofq2 .ticks li::before{content:"✓";color:var(--gold);font-weight:800;margin-right:10px}
+#tofq2 .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 30px 70px #0008;min-height:470px;display:flex;flex-direction:column}
+#tofq2 .bar{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+#tofq2 .track{height:6px;background:#ffffff14;border-radius:9px;margin:10px 0 22px;overflow:hidden}
+#tofq2 .fill{height:100%;width:0;background:linear-gradient(90deg,var(--gold),#e9b97a);transition:width .35s}
+#tofq2 .q{font:400 clamp(24px,2.6vw,30px)/1.15 Georgia,serif;color:var(--cream);margin-bottom:6px}
+#tofq2 .hint{font-size:14px;color:var(--muted);margin-bottom:18px}
+#tofq2 .opts{display:grid;gap:10px}
+#tofq2 .opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;cursor:pointer;background:#ffffff0a;border:1px solid var(--line);color:var(--cream);border-radius:11px;padding:14px 16px;font:600 15px/1.35 Arial,Helvetica,sans-serif;transition:border-color .15s,background .15s,transform .1s}
+#tofq2 .opt:hover,#tofq2 .opt:focus-visible{border-color:var(--gold);background:#f4d8ae14;outline:none}
+#tofq2 .opt:active{transform:scale(.99)}
+#tofq2 .opt.sel{border-color:var(--gold);background:#f4d8ae22}
+#tofq2 .opt .k{flex:0 0 28px;height:28px;border-radius:7px;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;color:var(--gold)}
+#tofq2 .opt small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:2px}
+#tofq2 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#tofq2 label.f{display:block;font-size:13px;font-weight:700;color:var(--cream);margin:14px 0 6px}
+#tofq2 select,#tofq2 input[type=text],#tofq2 input[type=tel],#tofq2 input[type=email]{width:100%;border-radius:10px;border:1px solid var(--line);background:#0b1d31;color:var(--cream);padding:13px 14px;font:15px Arial,Helvetica,sans-serif;appearance:none}
+#tofq2 select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 14px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+#tofq2 select:focus,#tofq2 input:focus{border-color:var(--gold);outline:none}
+#tofq2 .err{color:#ffb4b4;font-size:13px;margin-top:6px}
+#tofq2 .nav{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:20px;gap:12px}
+#tofq2 .back{background:none;border:0;color:var(--muted);cursor:pointer;font:600 14px Arial,Helvetica,sans-serif;padding:8px 0}
+#tofq2 .back:hover{color:var(--cream)}
+#tofq2 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:9px;padding:14px 22px;font:800 15px Arial,Helvetica,sans-serif;cursor:pointer;border:1px solid var(--red);background:var(--red);color:#fff;transition:background .15s,transform .1s}
+#tofq2 .btn:hover{background:var(--red2)}
+#tofq2 .btn:disabled{opacity:.55;cursor:wait}
+#tofq2 .btn.alt{background:transparent;border-color:var(--line);color:var(--cream)}
+#tofq2 .btn.alt:hover{border-color:var(--gold)}
+#tofq2 .btn.full{width:100%}
+#tofq2 .consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--muted);margin-top:14px;line-height:1.5}
+#tofq2 .consent input{margin-top:3px;accent-color:var(--red)}
+#tofq2 .ready{display:inline-block;background:#f4d8ae22;color:var(--gold);border:1px solid #f4d8ae55;border-radius:99px;padding:5px 12px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+#tofq2 .priv{font-size:12px;color:#c2cddd99;text-align:center;margin-top:10px}
+@media(max-width:900px){#tofq2 .wrap{grid-template-columns:1fr;padding:40px 16px;gap:28px}#tofq2 .card{padding:22px;min-height:0}#tofq2 .intro .lead,#tofq2 .intro .ticks{display:none}#tofq2 h1{margin:12px 0 4px}#tofq2 .stats{margin-top:18px}}
+@media(max-width:480px){#tofq2 .two{grid-template-columns:1fr}}
+</style>
+
+<div class="wrap" id="tofq2-main">
+  <!-- LEFT: message match with the ads -->
+  <div class="intro">
+    <span class="eyebrow">Free 60-second hot tub quiz</span>
+    <h2 class="qh">Find your <em>perfect</em> Bullfrog hot tub.</h2>
+    <p class="lead">Eight quick taps tell us who will soak, how you will use it and how much room you have. You will see the Bullfrog model that fits right away, and a local Tubs of Fun specialist will call with its holiday payment and what is in stock.</p>
+    <div class="stats">
+      <div class="stat"><b>0%</b><span>Interest financing</span></div>
+      <div class="stat"><b>$0</b><span>Down payment</span></div>
+    </div>
+    <p class="fine">On in-stock tubs with approved credit. See store for details. Promotion not offered with any other discount.</p>
+    <ul class="ticks">
+      <li>See your match on screen right away</li>
+      <li>A local specialist from our West Fargo store calls you</li>
+      <li>Try your match in our showroom with a Test Dip</li>
+    </ul>
+  </div>
+
+  <!-- RIGHT: quiz card -->
+  <div class="card" id="tofq2-card" aria-live="polite">
+    <div class="bar"><span id="tofq2-count">Question 1 of 8</span><span id="tofq2-pct">0%</span></div>
+    <div class="track"><div class="fill" id="tofq2-fill"></div></div>
+    <div id="tofq2-body"></div>
+    <div class="nav" id="tofq2-nav">
+      <button type="button" class="back" id="tofq2-back" hidden>← Back</button>
+      <button type="button" class="btn" id="tofq2-next" hidden>Continue →</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var THANKS = "https://tubsoffun.com/quiz-thank-you-geo";
+  var VARIANT = "geo";
+  var HOOK = "https://services.leadconnectorhq.com/hooks/Q8i1yKqsccON1uqGARTN/webhook-trigger/e9980911-22f2-45a9-afa8-cbfe08048872";
+
+  /* Bullfrog lineup from tubsoffun.com series pages. w/l = footprint in inches. lounge: # of loungers (null = not listed). */
+  var MODELS = [
+    {n:"X5L",s:"X",seats:3,lounge:1,w:68,l:84},{n:"X6R",s:"X",seats:5,lounge:0,w:79,l:79},{n:"X6L",s:"X",seats:6,lounge:1,w:80,l:88},
+    {n:"X7",s:"X",seats:8,lounge:0,w:88,l:88},{n:"X7L",s:"X",seats:6,lounge:1,w:88,l:88},{n:"X8",s:"X",seats:8,lounge:0,w:94,l:94},
+    {n:"X8L",s:"X",seats:7,lounge:1,w:94,l:94},{n:"A5D",s:"A",seats:3,lounge:2,w:68,l:84},{n:"A6",s:"A",seats:6,lounge:0,w:80,l:88},
+    {n:"A6L",s:"A",seats:6,lounge:1,w:80,l:88},{n:"A7",s:"A",seats:8,lounge:0,w:88,l:88},{n:"A7L",s:"A",seats:6,lounge:1,w:88,l:88},
+    {n:"A7D",s:"A",seats:5,lounge:2,w:88,l:88},{n:"A8",s:"A",seats:8,lounge:0,w:94,l:94},{n:"A8L",s:"A",seats:7,lounge:1,w:94,l:94},
+    {n:"A9L",s:"A",seats:9,lounge:1,w:94,l:110},{n:"M6",s:"M",seats:7,lounge:null,w:80,l:91},{n:"M7",s:"M",seats:9,lounge:null,w:91,l:91},
+    {n:"M8",s:"M",seats:9,lounge:null,w:94,l:94},{n:"M9",s:"M",seats:10,lounge:null,w:94,l:110}
+  ];
+  var SERIES = {X:{name:"X Series"},A:{name:"A Series"},M:{name:"M Series"}};
+
+  /* ---------- Questions ---------- */
+  var STEPS = [
+    {id:"people",type:"tiles",q:"Who will be soaking most of the time?",hint:"Pick the usual crowd, not the once-a-year party.",
+     o:[["1","Just me"],["2","Me and my partner"],["4","A family or group of 3–4"],["6","5–6 people"],["7","7 or more. We love to entertain!"]]},
+    {id:"reason",type:"tiles",q:"What's the #1 reason you want a hot tub?",
+     o:[["relax","Relax and unwind","De-stress after work and sleep better"],["therapy","Sore muscles, back or joints","Targeted massage and recovery"],["family","Family time and entertaining","Quality time and hosting friends"],["wellness","A daily wellness routine","Warm-water health benefits all year"]]},
+    {id:"lounge",type:"tiles",q:"Do you want a lounge seat to stretch out?",hint:"A lounger lets you lie back with jets from head to toe, but it takes the room of about two seats.",
+     o:[["yes","Yes, I want to stretch out"],["no","No, give me more upright seats"],["unsure","Not sure. Help me decide."]]},
+    {id:"space",type:"tiles",q:"How much room do you have for it?",hint:"Measure the spot if you can. Bullfrog tubs range from about 5'8\" to 9'2\" long.",
+     o:[["small","Tight: about 7 ft or less","Smaller deck or patio"],["standard","Average: about 7–8 ft","Typical deck or patio"],["large","Plenty of room: 8 ft or more","Big yard or patio"],["unsure","Not sure yet","We can help you measure"]]},
+    {id:"place",type:"tiles",q:"Where will your hot tub sit?",
+     o:[["deck","On a deck"],["patio","On a concrete patio or pad"],["yard","In the yard (will need a pad or base)"],["unsure","Not sure yet"]]},
+    {id:"money",type:"selects",q:"Let's talk budget.",hint:"This just helps us match the right series. No commitment.",
+     f:[{id:"payment",label:"Payment preference",o:[["monthly","Low monthly payments (0% financing)"],["cash","Pay in full"],["both","Not sure yet, show me both"]]},
+        {id:"budget",label:"Total budget you're comfortable with",o:[["u10","Under $10,000"],["10-15","$10,000 – $15,000"],["15-22","$15,000 – $22,000"],["22p","$22,000+"],["unsure","Not sure. What does $99/month get me?"]]}]},
+    {id:"priority",type:"selects",q:"What matters most to you?",hint:"Pick your top priority and tell us if you're replacing a tub.",
+     f:[{id:"priority",label:"What matters to you most",o:[["massage","The best massage and hydrotherapy"],["payment","The lowest monthly payment"],["maintenance","Easy, low-maintenance water care"],["energy","Low energy costs through ND winters"],["space","Room for everyone"],["style","Looks and style (lighting, sound, finishes)"]]},
+        {id:"current",label:"Is this your first hot tub?",o:[["first","Yes, my first hot tub"],["replace","No, I'm replacing an old one"],["before","I've owned one before"]]}]},
+    {id:"timeline",type:"tiles",q:"When do you want to be soaking?",
+     o:[["asap","As soon as possible"],["winter","Sometime this winter"],["spring","Around spring"],["looking","Just looking right now"]]}
+  ];
+  var LABELS = {}; STEPS.forEach(function(s){ (s.o||[]).forEach(function(o){LABELS[s.id+":"+o[0]]=o[1];}); (s.f||[]).forEach(function(f){f.o.forEach(function(o){LABELS[f.id+":"+o[0]]=o[1];});}); });
+
+  var A = {}, i = 0, started = false;
+  var $ = function(id){return document.getElementById(id);};
+  var body=$("tofq2-body"), back=$("tofq2-back"), next=$("tofq2-next");
+  function dl(o){ try{ (window.dataLayer=window.dataLayer||[]).push(o);}catch(e){} }
+  function esc(t){ return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+  var TOTAL = STEPS.length + 1;
+
+  function progress(n){
+    var pct = Math.round(n / TOTAL * 100);
+    $("tofq2-fill").style.width = pct + "%"; $("tofq2-pct").textContent = pct + "%";
+    $("tofq2-count").textContent = n < STEPS.length ? ("Question " + (n+1) + " of " + STEPS.length) : "Last step";
+  }
+
+  function render(){
+    progress(i); back.hidden = (i === 0); next.hidden = true;
+    if (i >= STEPS.length) return renderContact();
+    var s = STEPS[i], h = '<p class="q">' + esc(s.q) + '</p>' + (s.hint ? '<p class="hint">' + esc(s.hint) + '</p>' : '<p class="hint">Tap an answer to continue</p>');
+    if (s.type === "tiles"){
+      h += '<div class="opts">' + s.o.map(function(o,k){
+        return '<button type="button" class="opt' + (A[s.id]===o[0]?' sel':'') + '" data-v="' + o[0] + '"><span class="k">' + "ABCDE"[k] + '</span><span>' + esc(o[1]) + (o[2] ? '<small>' + esc(o[2]) + '</small>' : '') + '</span></button>';
+      }).join("") + '</div>';
+      body.innerHTML = h;
+      body.querySelectorAll(".opt").forEach(function(b){ b.onclick = function(){
+        A[s.id] = b.getAttribute("data-v");
+        if(!started){started=true; dl({event:"tof_quiz_start",quiz_variant:VARIANT});}
+        dl({event:"tof_quiz_step",quiz_step:i+1,quiz_question:s.id,quiz_variant:VARIANT});
+        b.classList.add("sel"); setTimeout(function(){ i++; render(); }, 180);
+      };});
+    } else {
+      h += s.f.map(function(f){
+        return '<label class="f" for="tofq2-' + f.id + '">' + esc(f.label) + '</label><select id="tofq2-' + f.id + '"><option value="">Choose one…</option>' +
+          f.o.map(function(o){ return '<option value="' + o[0] + '"' + (A[f.id]===o[0]?' selected':'') + '>' + esc(o[1]) + '</option>'; }).join("") + '</select>';
+      }).join("") + '<p class="err" id="tofq2-serr" hidden>Please choose an option for each question.</p>';
+      body.innerHTML = h; next.hidden = false; next.textContent = "Continue →";
+      next.onclick = function(){
+        var ok = true; s.f.forEach(function(f){ var v=$("tofq2-"+f.id).value; if(!v) ok=false; else A[f.id]=v; });
+        if(!ok){ $("tofq2-serr").hidden=false; return; }
+        dl({event:"tof_quiz_step",quiz_step:i+1,quiz_question:s.id,quiz_variant:VARIANT}); i++; render();
+      };
+    }
+  }
+
+  function renderContact(){
+    body.innerHTML =
+      '<span class="ready">Your match is ready</span>' +
+      '<p class="q">Where should we send your perfect hot tub?</p>' +
+      '<p class="hint">We\'ll show your Bullfrog match right after this. A local specialist will follow up with your payment options and what\'s in stock.</p>' +
+      '<div class="two"><div><label class="f" for="tofc-fn">First name</label><input type="text" id="tofc-fn" autocomplete="given-name"></div>' +
+      '<div><label class="f" for="tofc-ln">Last name</label><input type="text" id="tofc-ln" autocomplete="family-name"></div></div>' +
+      '<div class="two"><div><label class="f" for="tofc-ph">Mobile phone</label><input type="tel" id="tofc-ph" autocomplete="tel" inputmode="tel"></div>' +
+      '<div><label class="f" for="tofc-zip">ZIP code</label><input type="text" id="tofc-zip" autocomplete="postal-code" inputmode="numeric" maxlength="5"></div></div>' +
+      '<label class="f" for="tofc-em">Email</label><input type="email" id="tofc-em" autocomplete="email">' +
+      '<label class="consent"><input type="checkbox" id="tofc-sms"><span>Yes, Tubs of Fun! may text me about my inquiry and appointments. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out. Consent is not a condition of purchase.</span></label>' +
+      '<p class="err" id="tofc-err" hidden></p>' +
+      '<button type="button" class="btn full" id="tofc-go" style="margin-top:16px">Show My Perfect Hot Tub →</button>' +
+      '<p class="priv">Your info stays with Tubs of Fun! No spam, ever.</p>';
+    $("tofc-go").onclick = submit;
+  }
+
+  /* ---------- Matching ---------- */
+  function match(a){
+    var need = Math.min(+a.people || 2, 8) === 7 ? 8 : (+a.people || 2), maxL = {small:84, standard:94}[a.space] || 999;
+    function score(m){
+      var sc = 0, over = m.seats - need;
+      sc -= over * (a.reason === "family" || a.priority === "space" ? 0.4 : 1.5);
+      if (a.space === "large" && need >= 8 && m.seats >= 9) sc += 2;
+      if (a.lounge === "yes") sc += m.lounge === null ? -2 : (m.lounge >= 1 ? 6 + (m.lounge === 2 && need <= 3 ? 2 : 0) : -6);
+      if (a.lounge === "no")  sc += m.lounge === 0 ? 4 : (m.lounge === null ? 0 : -2);
+      if (a.reason === "therapy") sc += {X:0,A:5,M:6}[m.s];
+      if (a.reason === "relax" && m.lounge >= 1) sc += 2;
+      if (a.reason === "family" && m.seats >= 7) sc += 3;
+      if (a.reason === "wellness") sc += {X:0,A:3,M:3}[m.s];
+      var b = {u10:{X:8,A:-4,M:-12},"10-15":{X:3,A:5,M:-10},"15-22":{X:-2,A:7,M:-3},"22p":{X:-4,A:3,M:8},unsure:{X:5,A:2,M:-6}}[a.budget] || {X:0,A:0,M:0};
+      sc += b[m.s];
+      if (a.budget === "10-15" && m.s === "A" && m.seats >= 7) sc -= 3;
+      if (a.budget === "22p" && (m.n === "A9L" || m.n === "A8L")) sc += 3;
+      if (a.priority === "massage") sc += {X:0,A:3,M:4}[m.s];
+      if (a.priority === "payment") sc += {X:5,A:0,M:-4}[m.s];
+      if (a.priority === "maintenance") sc += {X:0,A:1,M:2}[m.s];
+      if (a.priority === "style") sc += {X:0,A:2,M:3}[m.s];
+      if (a.space === "unsure" && m.l > 94) sc -= 3;
+      return sc;
+    }
+    var pool = MODELS.filter(function(m){ return m.seats >= need && m.l <= maxL; }), roomy = false;
+    if (!pool.length){ pool = MODELS.filter(function(m){ return m.seats >= need; }); roomy = true; }
+    var ranked = pool.map(function(m){ return {m:m, sc:score(m) - (roomy ? (m.l - 84) / 2 : 0)}; }).sort(function(x,y){ return y.sc - x.sc || x.m.l - y.m.l; });
+    return {best:ranked[0].m, alt:ranked[1] ? ranked[1].m : null, roomy:roomy};
+  }
+
+  function leadPriority(a){
+    if (a.timeline === "looking") return "Cold";
+    if (a.timeline === "spring") return "Warm";
+    return "Hot";
+  }
+
+  function submit(){
+    var fn=$("tofc-fn").value.trim(), ln=$("tofc-ln").value.trim(), ph=$("tofc-ph").value.replace(/\D/g,""), em=$("tofc-em").value.trim(), zip=$("tofc-zip").value.trim(), err=$("tofc-err");
+    if (ph.length === 11 && ph.charAt(0) === "1") ph = ph.slice(1);
+    var msg = !fn ? "Please enter your first name." : ph.length !== 10 ? "Please enter a 10-digit phone number." : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em) ? "Please enter a valid email address." : (zip && !/^\d{5}$/.test(zip)) ? "Please enter a 5-digit ZIP code." : "";
+    if (msg){ err.textContent = msg; err.hidden = false; return; }
+    err.hidden = true;
+    var r = match(A), go = $("tofc-go"); go.disabled = true; go.textContent = "Finding your match…";
+    var q = new URLSearchParams(location.search), lab = function(k){ return LABELS[k + ":" + A[k]] || ""; };
+    var payload = {
+      first_name:fn, last_name:ln, phone:"+1"+ph, email:em, postal_code:zip, sms_consent:$("tofc-sms").checked ? "Yes" : "No",
+      quiz_people:lab("people"), quiz_reason:lab("reason"), quiz_lounger:lab("lounge"), quiz_space:lab("space"), quiz_placement:lab("place"),
+      quiz_payment_preference:lab("payment"), quiz_budget:lab("budget"), quiz_priority:lab("priority"), quiz_current_tub:lab("current"), quiz_timeline:lab("timeline"),
+      recommended_model:"Bullfrog " + r.best.n, recommended_series:SERIES[r.best.s].name, runner_up_model:r.alt ? "Bullfrog " + r.alt.n : "",
+      lead_priority:leadPriority(A),
+      quiz_summary:"Match: Bullfrog " + r.best.n + " | " + lab("people") + " | " + lab("reason") + " | Lounger: " + lab("lounge") + " | Space: " + lab("space") + " (" + lab("place") + ") | " + lab("payment") + ", " + lab("budget") + " | Priority: " + lab("priority") + " | " + lab("current") + " | Timeline: " + lab("timeline"),
+      source:"Perfect Hot Tub Quiz - Programmatic", quiz_variant:"Programmatic (Propellant)", landing_params:location.search.slice(0,500), page_url:location.href.split("?")[0],
+      utm_source:q.get("utm_source")||"", utm_medium:q.get("utm_medium")||"", utm_campaign:q.get("utm_campaign")||"", utm_content:q.get("utm_content")||"", utm_term:q.get("utm_term")||"",
+      fbclid:q.get("fbclid")||"", gclid:q.get("gclid")||""
+    };
+    fetch(HOOK, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(payload), keepalive:true})
+      .then(function(res){ if(!res.ok) throw new Error(res.status);
+        dl({event:"tof_geo_quiz_submit", recommended_model:payload.recommended_model, lead_priority:payload.lead_priority, quiz_timeline:payload.quiz_timeline, quiz_variant:VARIANT});
+        try{ sessionStorage.setItem("tofq_geo_conv", String(Date.now())); }catch(e){}
+        var p = new URLSearchParams({m:r.best.n, alt:r.alt ? r.alt.n : "", ppl:A.people||"", lng:A.lounge||"", rsn:A.reason||"", rm:r.roomy ? "1" : "0", lp:payload.lead_priority});
+        setTimeout(function(){ location.href = THANKS + "?" + p.toString(); }, 250); })
+      .catch(function(){ go.disabled=false; go.textContent="Show My Perfect Hot Tub →"; err.textContent="Something went wrong sending your answers. Please try again, or call us at (701) 234-0705."; err.hidden=false; });
+  }
+
+  back.onclick = function(){ if (i > 0){ i--; render(); } };
+  render();
+})();
+</script>
+</div>
+<!-- ===== /Tubs of Fun Quiz v2 GEO ===== -->
+
+<!-- 5. WHY NOW -->
+<section class="sec why">
+  <div class="in center">
+    <span class="kick">A gift for every season</span>
+    <h2 class="t">Built for a North Dakota winter</h2>
+    <p class="sub">A hot tub earns its place in the coldest months, when a short walk across the deck ends in 104-degree water and the whole family has a reason to put their phones down.</p>
+    <div class="grid" style="text-align:left">
+      <div class="wcard"><div class="ph" style="background-image:url('https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://assets.cdn.filesafe.space/Q8i1yKqsccON1uqGARTN/media/675c677a6876bdc166de87ce.jpeg')"></div><div class="bd"><h3>Time together, every night</h3><p>Kids, partners and friends end up in the same place at the same time, which is rare enough in a busy house to be worth giving.</p></div></div>
+      <div class="wcard"><div class="ph" style="background-image:url('https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://assets.cdn.filesafe.space/Q8i1yKqsccON1uqGARTN/media/67b3852d551acb27b820f9b6.jpeg')"></div><div class="bd"><h3>Relief for tired muscles</h3><p>Warm water and targeted jets help sore backs and shoulders unwind after a long day, and Bullfrog lets you choose the massage each seat delivers.</p></div></div>
+      <div class="wcard"><div class="ph" style="background-image:url('https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://assets.cdn.filesafe.space/Q8i1yKqsccON1uqGARTN/media/6acfae84ebf7eb1c9ed0ef08.png');background-position:70% center"></div><div class="bd"><h3>Your own backyard escape</h3><p>Steam rising off the water on a snowy night is the kind of evening people remember, and it is waiting a few steps from your back door.</p></div></div>
+    </div>
+    <div style="margin-top:40px"><a class="pbtn js-quiz" href="#tofq2" data-cta="why">Find My Perfect Hot Tub <span class="ar">→</span></a></div>
+  </div>
+</section>
+
+<!-- 6. TRADE-IN -->
+<section class="sec trade">
+  <div class="in">
+    <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_900/u_https://assets.cdn.filesafe.space/Q8i1yKqsccON1uqGARTN/media/6aeb66bf31d623e532ab97b6.png" width="900" height="900" alt="Trade In and Trade Up: find your next hot tub at Tubs of Fun" loading="lazy">
+    <div>
+      <span class="kick">Already own a hot tub?</span>
+      <h2 class="t">Trade in your old spa and trade up to a new Bullfrog</h2>
+      <p class="sub">If your current tub needs more repairs than it is worth, or it no longer fits the way your family uses it, our team can evaluate it for a trade-in toward a new Bullfrog.</p>
+      <ul class="list">
+        <li>Take the quiz first so we know which new model fits you</li>
+        <li>Tell your specialist the brand, model and age of your current tub</li>
+        <li>Photos of the tub, cover and cabinet help us evaluate it</li>
+      </ul>
+      <div class="ctas" style="margin-top:0">
+        <a class="pbtn js-quiz" href="#tofq2" data-cta="trade">Find My Next Hot Tub <span class="ar">→</span></a>
+        <a class="pbtn navy" href="https://tubsoffun.com/trade-in-trade-up" data-cta="trade_details">Trade-In Details</a>
+      </div>
+      <p class="note" style="margin-top:16px">Trade-in acceptance and value are subject to evaluation. Ask your specialist how a trade-in works with the holiday offer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. LOCAL -->
+<section class="sec local">
+  <div class="in">
+    <div>
+      <span class="kick" style="color:var(--gold)">Your local hot tub store</span>
+      <h2 class="t">West Fargo has trusted Tubs of Fun since 1991</h2>
+      <p class="sub">The local team that helps you choose your hot tub is the same team that services it and answers the phone when you have a question years from now.</p>
+      <div class="facts">
+        <div class="fact"><b>Try it with a Test Dip</b><span>Feel the jets and seats in our showroom at 601 Main Ave W before you decide.</span></div>
+        <div class="fact"><b>Our own service department</b><span>Monday to Friday, 8 am to 5 pm, with weekends by appointment.</span></div>
+        <div class="fact"><b>Bullfrog Spas dealer</b><span>Bullfrog JetPak seats let you pick the massage that suits you.</span></div>
+        <div class="fact"><b>Showroom hours</b><span>Monday to Friday, 9 am to 6 pm. Saturday, 9 am to 2 pm.</span></div>
+      </div>
+    </div>
+    <img class="bear" src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_600/u_https://assets.cdn.filesafe.space/Q8i1yKqsccON1uqGARTN/media/67f82cfe63dd2e37e74cfd25.png" width="400" height="600" alt="Tubby Fun, the Tubs of Fun polar bear mascot, waving" loading="lazy">
+  </div>
+</section>
+
+<!-- 8. FAQ -->
+<section class="sec faq" style="background:var(--bg)">
+  <div class="in">
+    <div class="center"><span class="kick">Good to know</span><h2 class="t">Holiday offer questions</h2></div>
+    <details open><summary>What is the Ultimate Gift Event offer?</summary><p>You get 0% interest financing and $0 down on in-stock hot tubs, with approved credit. Payments start from $99 a month depending on the model. See store for complete details and financing terms.</p></details>
+    <details><summary>Which hot tubs qualify?</summary><p>The offer covers the tubs we have in stock. Inventory changes as models sell, so your specialist will confirm exactly what is available when they call.</p></details>
+    <details><summary>What happens after I take the quiz?</summary><p>You see your recommended Bullfrog model on screen as soon as you finish. A Tubs of Fun specialist then calls to go over that model's monthly payment, the in-stock options and delivery. The quiz is free, and taking it does not commit you to anything.</p></details>
+    <details><summary>Can I combine this offer with another discount?</summary><p>No. This promotion is not offered with any other discount.</p></details>
+    <details><summary>Can I trade in my old hot tub?</summary><p>Trade-in evaluations are available. Eligibility and value depend on the tub's condition, so mention it to your specialist and have the brand, model, approximate age and a few photos ready.</p></details>
+    <details><summary>How long does the event run?</summary><p>Call us at (701) 234-0705 to confirm the current promotion dates. Because the offer applies to in-stock tubs, the best selection is available early.</p></details>
+    <details><summary>Can I see the hot tubs in person?</summary><p>Yes. Our showroom is at 601 Main Ave W, West Fargo, ND 58078, open Monday to Friday from 9 am to 6 pm and Saturday from 9 am to 2 pm. Ask about a Test Dip to try your match before you buy.</p></details>
+  </div>
+</section>
+
+<!-- 9. FINAL CTA -->
+<section class="sec final">
+  <div class="in">
+    <span class="kick" style="color:var(--gold)">The Ultimate Gift Event</span>
+    <h2 class="t">Give your family the warmest gift of the year</h2>
+    <p class="sub" style="margin:0 auto">Take the 60-second quiz, see the Bullfrog that fits you, and let us show you how little it costs each month with 0% interest and $0 down.</p>
+    <div class="ctas"><a class="pbtn js-quiz" href="#tofq2" data-cta="final">Find My Perfect Hot Tub <span class="ar">→</span></a><a class="pbtn ghost" href="tel:+17012340705" data-cta="final_call">Call (701) 234-0705</a></div>
+    <p class="fine">0% interest financing and $0 down on in-stock tubs with approved credit. See store for details. Promotion not offered with any other discount.</p>
+  </div>
+</section>
+
+<div class="stick" id="tofp-stick"><a class="pbtn js-quiz" href="#tofq2" data-cta="sticky">Find My Perfect Hot Tub <span class="ar">→</span></a></div>
+
+<script>
+(function(){
+  var root = document.getElementById("tofp");
+  function dl(o){ try{ (window.dataLayer = window.dataLayer || []).push(o); }catch(e){} }
+  root.querySelectorAll(".js-quiz").forEach(function(a){
+    a.addEventListener("click", function(e){
+      var q = document.getElementById("tofq2"); if(!q) return;
+      e.preventDefault();
+      q.scrollIntoView({behavior: "smooth", block: "start"});
+      dl({event: "tof_promo_cta_click", cta: a.getAttribute("data-cta") || ""});
+    });
+  });
+  root.querySelectorAll('a[href^="tel:"]').forEach(function(a){
+    a.addEventListener("click", function(){ dl({event: "tof_promo_call_click", cta: a.getAttribute("data-cta") || ""}); });
+  });
+  var stick = document.getElementById("tofp-stick"), hero = root.querySelector(".hero"), quiz = document.getElementById("tofq2");
+  if (stick && "IntersectionObserver" in window){
+    var heroVis = true, quizVis = false;
+    function upd(){ stick.classList.toggle("on", !heroVis && !quizVis); }
+    new IntersectionObserver(function(es){ heroVis = es[0].isIntersecting; upd(); }).observe(hero);
+    if (quiz) new IntersectionObserver(function(es){ quizVis = es[0].isIntersecting; upd(); }, {threshold: 0.05}).observe(quiz);
+  }
+})();
+</script>
+</div>
